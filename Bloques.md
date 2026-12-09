@@ -1,7 +1,7 @@
 # Spyke bloques
 
-Lo primero que vamos a registrar son los puertos que tengo en mi robot:
-
+Lo primero que tenemos que haces es registrar los puertos que tengo en uso en el hub:
+En este caso puedes ver una captura de la lectura que hace el programa.
 ![hub.png](hub.png)
 
 | F | B | E | A | D  | c |
