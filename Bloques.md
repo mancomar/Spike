@@ -22,7 +22,7 @@ Empezamos con el primer programa:
 
 Definimos el movimiento de nuestro robot mediante un bloque personalizado en el que concretamos las características de nuestro robot. Arrancamos el programa con un bloque de color rojo.
 
-El diámetro de rueda es 6,24→ 3,14*6,24=19,6cm el perímetro de la rueda.
+El diámetro de rueda es 6,24→ 3,14*6,24=19,6cm el perímetro de la rueda. El perímetro me da la distancia que recorre el robot en una rotación.
 
 ![Primer.png](Primer.png)
 
