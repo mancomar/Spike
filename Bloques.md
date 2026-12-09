@@ -43,7 +43,7 @@ Si queremos movernos 30cm debemos multiplicar este número por 18,37º/cm.
 ![Tercer.png](Tercer.png)
 
 Desplazamiento rectilíneo.
-
+En este programa vamos a desplazarnos en línea recta ayudándonos del sensor de giro o girosensor. Este sensor detecta tres giros diferentes, respecto al eje Z que es el de guiñada, respecto al eje X e Y.
 Medimos todo el tiempo el ángulo de guiñada y corregimos con este dato el error en la trayetoria. 
 
 Un consejo, si vas a fijar el ángulo de guiñada a 0 es mejor hacer una pausa de 2s, ayuda a que el sensor se estabilice.
